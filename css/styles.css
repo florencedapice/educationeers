@@ -226,12 +226,6 @@ ul { list-style: none; }
   max-width: 750px;
   text-shadow: 0 2px 8px rgba(0,0,0,0.35);
 }
-.site-logo {
-  width: 200px;
-  height: auto;
-  display: block;
-  margin: 0 auto;
-}
 
 /* ─── Mission ───────────────────────────────────────────────────── */
 .mission {
@@ -536,4 +530,12 @@ ul { list-style: none; }
 @media (max-width: 480px) {
   .hero-title { font-size: var(--text-xl); }
   .section-title { font-size: var(--text-xl); }
+}
+
+/*--- logo ----- */
+.logo {
+  width: 800px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
 }
