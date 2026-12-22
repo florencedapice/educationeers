@@ -533,8 +533,9 @@ ul { list-style: none; }
 }
 
 /*--- logo ----- */
-.logo {
+img.logo {
   width: 800px;
+  max-width: 70%;
   height: auto;
   display: block;
   margin: 0 auto;
